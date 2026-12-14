@@ -2,7 +2,7 @@
 
 Dennis Ritchie's [home page](https://www.nokia.com/bell-labs/about/dennis-m-ritchie) (alas, now silent) has a great collection of papers and anecdotes about Unix, C and their development.
 
-[Groklaw.net](https://www.groklaw.net) and Pamela Jones did an extraordinarily amazing job of covering the SCO vs. IBM lawsuit.
+[Groklaw.net](https://web.archive.org/web/20140430205522/http://www.groklaw.net/) and Pamela Jones did an extraordinarily amazing job of covering the SCO vs. IBM lawsuit.
 
 The [Unix Heritage Society](https://www.tuhs.org/) collects, curates and maintains old Unix systems and information. They have a good [mailing list](https://www.tuhs.org/mailman/listinfo/tuhs).
 

@@ -1,6 +1,6 @@
 # Unix Source Code
 
-At the present point in time (the end of 2015), a [legal ruling](https://www.groklaw.net/staticpages/index.php?page=20070810205256644) shows that Novell owns the copyrights to the Unix source code. This covers all code developed at Bell Labs, USL, AT&T etc. up to and including the latest version of System V. Other companies that have made and sold modified versions of Unix (e.g. IBM, Microsoft, Sun Microsystems) have copyrights on their versions of Unix.
+At the present point in time (the end of 2015), a [legal ruling](https://web.archive.org/web/20240511033023/http://www.groklaw.net/staticpages/index.php?page=20070810205256644) shows that Novell owns the copyrights to the Unix source code. This covers all code developed at Bell Labs, USL, AT&T etc. up to and including the latest version of System V. Other companies that have made and sold modified versions of Unix (e.g. IBM, Microsoft, Sun Microsystems) have copyrights on their versions of Unix.
 
 ## Current Availability
 
