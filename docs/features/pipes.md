@@ -1,6 +1,6 @@
 # Pipes
 
-**Wikipedia: ** [Pipeline (Unix)](https://en.wikipedia.org/wiki/Pipeline_(Unix))
+**Wikipedia:** [Pipeline (Unix)](https://en.wikipedia.org/wiki/Pipeline_(Unix))
 
 The idea of connecting an output from one process, via an in-kernel memory buffer, to the input of another process is entirely original to Unix.
 
