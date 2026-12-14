@@ -1,0 +1,30 @@
+# Hugo Config
+
+baseURL = "https://wiki.tuhs.org/"
+locale = "en-us"
+title = "The Unix Heritage Wiki"
+theme = "hugo-book"
+
+#[params]
+
+#[permalinks]
+#  blog = "/:contentbasename/"
+
+#[menu]
+#  # layouts/partials/nav.html iterates over .Site.Menus.main
+#  # https://gohugo.io/content-management/menus/#properties-site-configuration
+#  [[menu.home]]
+#    name = "Documentation"
+#    pageRef = "/docs/"
+#    weight = 10
+
+# https://gohugo.io/getting-started/configuration-markup/#highlight
+[markup]
+  [markup.highlight]
+    style = 'algol_nu'
+    tabWidth = 2
+  # https://gohugo.io/getting-started/configuration-markup/
+  [markup.goldmark.renderer]
+    unsafe = true
+  #[markup.goldmark.renderHooks.link]
+  #  useEmbedded = 'always'
