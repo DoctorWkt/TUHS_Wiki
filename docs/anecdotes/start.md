@@ -20,5 +20,7 @@ Mike Mahoney's [Oral History of Unix](https://www.tuhs.org/Archive/Documentation
 
 [Fear and Loathing on the Unix Trail](https://www.verysecurelinux.com/85jan.html) by Doug Merritt, Ken Arnold and Bob Toxen.
 
+## Unix in the 1980s
+
 [More Shell, Less Eggs](https://www.leancrew.com/all-this/2011/12/more-shell-less-egg/) by Dr. Drang. Recounts Doug McIlroy's
 critique of a literate programming example written by Donald Knuth.
