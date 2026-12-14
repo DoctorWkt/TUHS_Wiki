@@ -1,2 +1,13 @@
 # TUHS_Wiki
-A static version of the Wiki on the TUHS Website
+
+This is a copy of the content in the Wiki at the TUHS website.
+All content is licensed under the
+[Creative Commons BY_NC_SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+license. The authors are those listed in this Github repository.
+
+The content from the first Git commit comes from the old
+Dokuwiki site _wiki.tuhs.org_. A private script was used to convert
+the content to MarkDown format.
+
+Additions, fixes and updates to the contents are most welcome.
+Please offer up pull requests.
