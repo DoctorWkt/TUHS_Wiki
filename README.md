@@ -7,7 +7,8 @@ license. The authors are those listed in this Github repository.
 
 The content from the first Git commit comes from the old
 Dokuwiki site _wiki.tuhs.org_. A private script was used to convert
-the content to MarkDown format.
+the content to MarkDown format. The authors of the original content
+were Warren Toomey and Matt G aka _segaloco_.
 
 Additions, fixes and updates to the contents are most welcome.
 Please offer up pull requests.
