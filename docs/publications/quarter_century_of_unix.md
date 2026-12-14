@@ -1,6 +1,6 @@
 # A Quarter Century of Unix
 
-![:publications:book_covers:qcu.jpg?200](../media/publications/book_covers/qcu.jpg?200)
+![:publications:book_covers:qcu.jpg](../media/publications/book_covers/qcu.jpg)
 
 **Author: ** Peter Salus<br>
 **Paperback:** 272 pages<br>

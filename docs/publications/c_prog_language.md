@@ -1,6 +1,6 @@
 # The C Programming Language
 
-![publications:book_covers:c_prog_lang.jpg?nolink&220x288](../media/publications/book_covers/c_prog_lang.jpg?nolink&220x288)
+![publications:book_covers:c_prog_lang.jpg](../media/publications/book_covers/c_prog_lang.jpg)
 
 **Authors:** Brian Kernighan and Dennis Ritchie<br>
 **Paperback:** 272 pages<br>

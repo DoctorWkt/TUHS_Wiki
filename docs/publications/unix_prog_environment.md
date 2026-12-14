@@ -1,6 +1,6 @@
 # The Unix Programming Environment
 
-![publications:book_covers:unx_prog_env.jpg?nolink&220x285](../media/publications/book_covers/unx_prog_env.jpg?nolink&220x285)
+![publications:book_covers:unx_prog_env.jpg](../media/publications/book_covers/unx_prog_env.jpg)
 
 **Authors:** Brian Kernighan & Rob Pike<br>
 **Paperback:** 357 pages<br>
