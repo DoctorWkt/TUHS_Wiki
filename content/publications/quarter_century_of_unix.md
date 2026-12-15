@@ -1,6 +1,6 @@
 # A Quarter Century of Unix
 
-![:publications:book_covers:qcu.jpg](../media/publications/book_covers/qcu.jpg)
+![:publications:book_covers:qcu.jpg](/media/publications/book_covers/qcu.jpg)
 
 **Author: ** Peter Salus<br>
 **Paperback:** 272 pages<br>
@@ -18,4 +18,4 @@ The book itself says:
 *The book provides the first documented history of the development of the UNIX operating system, includes interviews with over 100 key figures in the UNIX community, contains classic photos and illustrations, and explains why UNIX succeeded.*
 
 Peter Salus has very graciously granted "TUHS the right to reproduce and distribute [a scanned version of the book], retaining<br>
-!the © 1994 information" (private e-mail to Warren Toomey, January 2015). The link to the PDF file is [here](../media/publications/qcu.pdf). However, if you can, please also purchase a [paper copy of the book](https://www.amazon.com/Quarter-Century-UNIX-Peter-Salus/dp/0201547775) so that Peter is still remunerated for all his hard work. Note that Peter and Addison-Wesley retain the copyrights to the work.
+!the © 1994 information" (private e-mail to Warren Toomey, January 2015). The link to the PDF file is [here](/media/publications/qcu.pdf). However, if you can, please also purchase a [paper copy of the book](https://www.amazon.com/Quarter-Century-UNIX-Peter-Salus/dp/0201547775) so that Peter is still remunerated for all his hard work. Note that Peter and Addison-Wesley retain the copyrights to the work.

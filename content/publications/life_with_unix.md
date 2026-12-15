@@ -1,6 +1,6 @@
 # Life with Unix
 
-![:publications:book_covers:life.gif](../media/publications/book_covers/life.gif)
+![:publications:book_covers:life.gif](/media/publications/book_covers/life.gif)
 
 **Authors: ** Don Libes and Sandy Ressler<br>
 **Paperback:** 346 pages<br>

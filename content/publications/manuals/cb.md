@@ -2,7 +2,7 @@
 
 ### Edition 2.3
 
-![](../../media/publications/manuals/cb_unix_manual.jpg)
+![](/media/publications/manuals/cb_unix_manual.jpg)
 
 [CB-UNIX Programmer's Manual](https://www.tuhs.org/Archive/Distributions/USDL/CB_Unix/man/)
 

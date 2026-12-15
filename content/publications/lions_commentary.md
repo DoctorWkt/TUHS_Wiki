@@ -1,6 +1,6 @@
 # Lion's Commentary on Unix 6th Edition
 
-![:publications:book_covers:lions_commentary_on_unix_6th_edition_with_source_code.jpg](../media/publications/book_covers/lions_commentary_on_unix_6th_edition_with_source_code.jpg)
+![:publications:book_covers:lions_commentary_on_unix_6th_edition_with_source_code.jpg](/media/publications/book_covers/lions_commentary_on_unix_6th_edition_with_source_code.jpg)
 
 **Authors: ** John Lions<br>
 **Paperback:** 254 pages<br>

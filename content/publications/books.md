@@ -1,6 +1,6 @@
 # Books
 
-![:publications:book_covers:all_backs_small.jpg](../media/publications/book_covers/all_backs_small.jpg)
+![:publications:book_covers:all_backs_small.jpg](/media/publications/book_covers/all_backs_small.jpg)
 
 [A Quarter Century of Unix](../publications/quarter_century_of_unix.md)
 

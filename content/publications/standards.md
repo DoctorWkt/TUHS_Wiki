@@ -2,8 +2,8 @@
 
 ### /usr/group
 
-![1984 /usr/group Proposed Standard](../media/publications/1984_usr_group.jpg)
-![1984 /usr/group Final Standard](../media/publications/usr_group_1984_cover.jpg)
+![1984 /usr/group Proposed Standard](/media/publications/1984_usr_group.jpg)
+![1984 /usr/group Final Standard](/media/publications/usr_group_1984_cover.jpg)
 
 Prepared on January 17, 1984, the /usr/group standard is an early UNIX standard proposed by the /usr/group international network of UNIX users.  This document was published along with the "Reviewer's Guide to the PROPOSED /usr/group Standard" as compiled March 14, 1984 and prepared by David L. Buck, which contains notes on the standard as well as a few focused papers on specific features such as file locking interfaces.
 
@@ -15,8 +15,8 @@ This document is intended to be used by both application and system vendors to a
 
 ### System V Interface Definition
 
-![1985 SVID Issue 1](../media/publications/1985_svid_1.jpg)
-!![1986 SVID Issue 2](../media/publications/1986_svid_issue_2.png)[1992 SVID Issue 3](../media/publications/1992_svid_issue_3.jpg)
+![1985 SVID Issue 1](/media/publications/1985_svid_1.jpg)
+!![1986 SVID Issue 2](/media/publications/1986_svid_issue_2.png)[1992 SVID Issue 3](/media/publications/1992_svid_issue_3.jpg)
 
 [System V Interface Definition Issue 2](https://www.bitsavers.org/pdf/att/unix/SVID/)
 
@@ -32,9 +32,9 @@ The System V Interface Definition (SVID) is intended for use by anyone who must 
 
 ### X/OPEN Portability Guide
 
-![1985 XPG1](../media/publications/1985_xpg1.jpg)
-![1986 XPG2](../media/publications/1987_xpg2.jpg)
-![1989 XPG3](../media/publications/1989_xpg3.jpg)
+![1985 XPG1](/media/publications/1985_xpg1.jpg)
+![1986 XPG2](/media/publications/1987_xpg2.jpg)
+![1989 XPG3](/media/publications/1989_xpg3.jpg)
 
 The X/Open Portability Guide was initially published in 1985 and was derived from both the /usr/group standard as well as the SVID.  A few excerpts from the Preface to the first issue:
 
@@ -51,10 +51,10 @@ XPG4 is the last and current issue and is a major influence on the IEEE 1003.1 P
 
 ### POSIX/IEEE 1003
 
-![1986 Draft POSIX Standard](../media/publications/1986_posix_draft.jpg)
-![1988 POSIX Standard](../media/publications/1988_posix.jpg)
-![1988 ISO POSIX Standard](../media/publications/posix.1-iso9945-1.jpg)
-![1992 POSIX 1003.2 Standard ](../media/publications/posix1003.2.jpg)
+![1986 Draft POSIX Standard](/media/publications/1986_posix_draft.jpg)
+![1988 POSIX Standard](/media/publications/1988_posix.jpg)
+![1988 ISO POSIX Standard](/media/publications/posix.1-iso9945-1.jpg)
+![1992 POSIX 1003.2 Standard ](/media/publications/posix1003.2.jpg)
 
 IEEE 1003.1, otherwise known as the POSIX standard, is published by the IEEE and is the current basis of the Single UNIX Specification as maintained and enforced by The Open Group.  Drawing from both the /usr/group and System V Interface Definition standards, POSIX aims to be a vendor-neutral standard applicable to diverse operating systems presenting a UNIX-like application programming interface.
 
@@ -70,7 +70,7 @@ The various interface facilities described herein are based on the 1984 /usr/gro
 
 ### Spec 1170/Single UNIX Specification
 
-![1995 Go Solo with the Single UNIX Specification](../media/publications/1995_sus.jpg)
+![1995 Go Solo with the Single UNIX Specification](/media/publications/1995_sus.jpg)
 
 [The Open Group Base Specifications Issue 6](https://pubs.opengroup.org/onlinepubs/009696899/)
 [The Open Group Base Specifications Issue 7](https://pubs.opengroup.org/onlinepubs/9699919799/)

@@ -44,7 +44,7 @@ These are likely the first manual editions to see any distribution outside of th
 
 ### Sixth Edition
 
-![Sixth Edition Bell Labs Manuals](../../media/publications/sixth_edition.jpg)
+![Sixth Edition Bell Labs Manuals](/media/publications/sixth_edition.jpg)
 
 
 The Sixth Edition manual describes the last version of UNIX prior to the Interdata 8/32 portability work and subsequent overarching kernel changes involved.  In addition, the section numbering after this edition transitions to Arabic numerals from the Roman numerals which have been in use since the beginning.  The following two sections are renamed and slightly adjusted:
@@ -61,7 +61,7 @@ The above photograph depicts the two separate volumes in standard report covers.
 
 ### Seventh Edition
 
-![Seventh Edition HRW](../../media/publications/seventh_edition.jpg)
+![Seventh Edition HRW](/media/publications/seventh_edition.jpg)
 
 [Seventh Edition Volume 1](https://man.cat-v.org/unix_7th/)
 
@@ -80,7 +80,7 @@ The above photograph depicts the HRW-published volumes from 1983.  Original V7 d
 
 ### Eighth Edition
 
-![Eighth Edition Bell Labs Manual](../../media/publications/manuals/eighth_edition.jpg)
+![Eighth Edition Bell Labs Manual](/media/publications/manuals/eighth_edition.jpg)
 
 [Eighth Edition Volume 1](https://archive.org/details/unixtimesharingsystemprogrammersmanualeighthedition)
 
@@ -100,7 +100,7 @@ The above cover scan was provided by Doug McIlroy.
 
 ### Ninth Edition
 
-![Ninth Edition Bell Labs Manual](../../media/publications/manuals/ninth_edition.jpg)
+![Ninth Edition Bell Labs Manual](/media/publications/manuals/ninth_edition.jpg)
 
 [Ninth Edition Artifacts](https://www.tuhs.org/cgi-bin/utree.pl?file=V9)
 
@@ -110,7 +110,7 @@ The above cover scan was provided by Doug McIlroy.
 
 ### Tenth Edition
 
-![Tenth Edition Saunders College Publishing](../../media/publications/tenth_edition.jpg)
+![Tenth Edition Saunders College Publishing](/media/publications/tenth_edition.jpg)
 
 [Tenth Edition Volume 1](https://archive.org/details/unixresearchsystemprogrammersmanualtentheditionfixed)
 
