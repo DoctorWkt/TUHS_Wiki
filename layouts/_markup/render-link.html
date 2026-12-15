@@ -1,0 +1,7 @@
+<!-- From https://gohugo.io/render-hooks/links/#examples -->
+<a href="{{ .Destination | safeURL }}"
+  {{- with .Title }} title="{{ . }}"{{ end -}}
+>
+  {{- with .Text }}{{ . }}{{ end -}}
+</a>
+{{- /* chomp trailing newline */ -}}

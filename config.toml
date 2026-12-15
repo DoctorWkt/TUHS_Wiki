@@ -26,5 +26,7 @@ theme = "hugo-book"
   # https://gohugo.io/getting-started/configuration-markup/
   [markup.goldmark.renderer]
     unsafe = true
-  #[markup.goldmark.renderHooks.link]
-  #  useEmbedded = 'always'
+  [markup.goldmark]
+    [markup.goldmark.renderHooks]
+      [markup.goldmark.renderHooks.link]
+        useEmbedded = 'always'
