@@ -17,4 +17,5 @@ This wiki aims to collect the available historical documents and recollections o
 
 UNIX is a registered trademark of [The Open Group.](https://www.opengroup.org/certifications/unix)
 
-*If you would like edit permissions on this wiki, contact Warren.*
+*If you have any changes to the content, please raise a pull request at
+[the TUHS Wiki repository](https://github.com/DoctorWkt/TUHS_Wiki).*
