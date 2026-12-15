@@ -128,7 +128,7 @@ After that, it was a bit anticlimactic. People would purchase a Unix source lice
 
 ## Then: Free Unix Source Licenses
 
-On the [13th of May, 2000](https://www.tuhs.org/PUPS/oldnews.html), SCO changed the price of their early Unix source licenses to $0, i.e. free. I don't seem to have an e-mail trail that describes the motivation behind this; however, by this time Dion had passed the early Unix reins over to David Eyes at SCO ([e-mail](https://www.tuhs.org/Archive/Documentation/Emails/dionj_wkt.html#2.2.32.19981123234323.009a45c0@mammoth.sco.com) dated November 1998).
+On the [20th of April, 2000](https://www.tuhs.org/pipermail/tuhs/2000-April/001330.html), SCO changed the price of their early Unix source licenses to $0, i.e. free. I don't seem to have an e-mail trail that describes the motivation behind this; however, by this time Dion had passed the early Unix reins over to David Eyes at SCO ([e-mail](https://www.tuhs.org/Archive/Documentation/Emails/dionj_wkt.html#2.2.32.19981123234323.009a45c0@mammoth.sco.com) dated November 1998).
 
 SCO now provided a [click-through page](https://web.archive.org/web/20000815225122/https://www.sco.com/offers/ancient.html) on their website where one could obtain the source license, and SCO still notified me of the new license holders. However, the click-through page (once clicked), gave the new license holder [a link to the Unix Archive](https://www.tuhs.org/PUPS/pupsfaq.html).
 
