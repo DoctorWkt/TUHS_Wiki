@@ -31,8 +31,8 @@ lives on the Internet as sources today as the CMU/Tektronix IP/TCP.
 Teklabs was 3Com's first customer and connected it to their 'UNET' TCP
 stack running on my PDP-11/70 (teklabs) [I've mentioned this before I
 hope I can find it in my unsorted boxes in the basement, but somewhere I
-have the mailing envelope for the magtape with a Dec 32 postmark on it
-- 3Com had a VC funding requirement of 'FCS' by the end of the year].
+have the mailing envelope for the magtape with a Dec 32 postmark on
+it - 3Com had a VC funding requirement of 'FCS' by the end of the year].
 
 Also, while at Tek, I wrote the original support for the Able "ENABLE"
 alternate MMU for Unibus systems to break the 256K-byte limit (the paper
