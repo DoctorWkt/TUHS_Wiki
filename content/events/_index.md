@@ -1,3 +1,11 @@
+---
+title: Timeline
+weight: 40
+params:
+  bookFlatSection: true
+  bookCollapseSection: true
+---
+
 # Unix Timeline and Events
 
 A [timeline](../events/timeline.md) of Unix's history

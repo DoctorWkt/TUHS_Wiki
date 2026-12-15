@@ -1,3 +1,11 @@
+---
+title: Images
+weight: 70
+params:
+  bookFlatSection: true
+  bookCollapseSection: true
+---
+
 # Unix Images and Photos
 
 *Please add hyperlinks of relevant Unix images & photos here!*

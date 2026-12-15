@@ -1,3 +1,11 @@
+---
+title: Publications
+weight: 90
+params:
+  bookFlatSection: true
+  bookCollapseSection: true
+---
+
 # Publications on Unix
 
 [Manuals](../publications/manuals.md)

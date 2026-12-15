@@ -1,3 +1,11 @@
+---
+title: People
+weight: 50
+params:
+  bookFlatSection: true
+  bookCollapseSection: true
+---
+
 # People Involved in Unix
 
 Here is an alphabetical list of people who have been involved in some way with the Unix operating system.

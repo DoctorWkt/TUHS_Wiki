@@ -1,3 +1,10 @@
+---
+weight: 30
+params:
+  bookFlatSection: true
+  bookCollapseSection: true
+---
+
 # The Features of Unix
 Hierarchical Filesystem<br>
 [Pipes](pipes.md)<br>

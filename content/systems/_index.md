@@ -1,3 +1,10 @@
+---
+weight: 10
+params:
+  bookFlatSection: true
+  bookCollapseSection: true
+---
+
 # Unix Systems
 
  * [Research Unix](../systems/research.md): The versions of Unix developed at Bell Laboratories

@@ -1,4 +1,14 @@
+---
+title: Glossary
+weight: 80
+params:
+  bookFlatSection: true
+  bookCollapseSection: true
+---
+
 # Unix Glossary
+
+_Lots more to add here!_
 
 ## P
 

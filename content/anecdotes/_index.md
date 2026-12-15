@@ -1,3 +1,11 @@
+---
+title: Anecdotes
+weight: 60
+params:
+  bookFlatSection: true
+  bookCollapseSection: true
+---
+
 # Interviews
 
 Mike Mahoney's [Oral History of Unix](https://www.tuhs.org/Archive/Documentation/OralHistory/)

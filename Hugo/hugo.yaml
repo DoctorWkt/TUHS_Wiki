@@ -1,8 +1,8 @@
 baseURL: https://newwiki.tuhs.org/
 title: Table of Contents
 theme: hugo-book
-
 copyright: "(c) TUHS, CC BY-NC-SA 4.0 licence"
+BookBreadcrumbs: true
 
 # Book configuration
 disablePathToLower: true
@@ -49,7 +49,7 @@ menu:
   # before: []
   after:
     - name: "Github"
-      url: "https://github.com/alex-shpak/hugo-book"
+      url: "https://github.com/DoctorWkt/TUHS_Wiki"
       weight: 10
 
 taxonomies:
