@@ -58,7 +58,7 @@ Here is an alphabetical list of people who have been involved in some way with t
 
 [Greg Chesson](greg_chesson.md)
 
-Clem Cole
+[Clem Cole](clem_cole.md)
 
 [Douglas Comer](douglas_comer.md)
 
