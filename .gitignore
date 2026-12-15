@@ -1,3 +1,9 @@
+# These are generated after `make` builds a phony target
+*.stamp
+
+# This is the generated bundle of static resources
+tuhs_wiki.tar.gz
+
 # Hugo
 public/
 .hugo_build.lock
