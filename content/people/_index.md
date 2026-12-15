@@ -118,7 +118,7 @@ Clem Cole
 
 Dave Horsfall
 
-[Mark Horton](../people/mark_horton.md)
+[Mary Ann Horton](../people/mary_ann_horton.md)
 
 [Andrew Hume](../people/andrew_hume.md)
 
