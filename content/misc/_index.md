@@ -1,5 +1,5 @@
 ---
-title: Misccellaneous
+title: Miscellaneous
 weight: 100
 params:
   bookFlatSection: true

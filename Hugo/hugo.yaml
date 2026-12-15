@@ -1,8 +1,9 @@
 baseURL: https://newwiki.tuhs.org/
-title: Table of Contents
+title: The Unix Heritage Wiki
 theme: hugo-book
 copyright: "(c) TUHS, CC BY-NC-SA 4.0 licence"
-BookBreadcrumbs: true
+bookBreadcrumbs: true
+bookPageLinks: false
 
 # Book configuration
 disablePathToLower: true
