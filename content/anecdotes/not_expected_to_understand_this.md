@@ -1,4 +1,4 @@
-## /* You are not expected to understand this */
+## /\* You are not expected to understand this */
 
 (taken from Dennis Ritchie's [home page](https://www.nokia.com/bell-labs/about/dennis-m-ritchie/odd.html))
 
@@ -10,7 +10,7 @@ Most probably just heard about it, but those who saw it in the flesh either had 
 
 It's often quoted as a slur on the quantity or quality of the comments in the Bell Labs research releases of Unix. Not an unfair observation in general, I fear, but in this case unjustified. The actual code and other commentary surrounding it were precisely this:
 
-<code>
+```
     /*
      * Switch to stack of the new process and set up
      * his segmentation registers.
@@ -36,7 +36,7 @@ It's often quoted as a slur on the quantity or quality of the comments in the Be
      * See the newproc comments.
      */
     return(1);
-</code>
+```
 
 So we tried to explain what was going on. "You are not expected to understand this" was intended as a remark in the spirit of "This won't be on the exam," rather than as an impudent challenge.
 
