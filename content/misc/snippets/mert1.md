@@ -2,7 +2,7 @@
 
 *This comes from a thread in the net.unix Usenet newsgroup*
 
-<code>
+```
 Relay-Version: version B 2.10 5/3/83; site utzoo.UUCP
 Posting-Version: version B 2.10.1 exptools 1/6/84; site ih1ap.UUCP
 Path: utzoo!linus!decvax!harpo!ihnp4!ih1ap!pat
@@ -554,4 +554,4 @@ quote:  "Values of beta will result in dom!"
 			Dale DeJager
 			AT&T Information Systems
 			Lincroft, N.J.
-</code>
+```

@@ -25,7 +25,7 @@ Anonymous FTP access to the Unix Archive is available from:
   * [ftp://ftp.uni-sofia.bg/UnixArchive/](ftp://ftp.uni-sofia.bg/UnixArchive/) in Bulgaria.
 
 
-# Rsync Access
+## Rsync Access
 
 The Unix Archive can also be accessed via an rsync server on www.tuhs.org. See the [rsync web page](https://rsync.samba.org/) for details on how to obtain a client.
 
@@ -42,7 +42,7 @@ The rsync access is divided into a number of categories in order to ease the loa
 
 You can use rsync to mirror each section. To mirror the complete archive, you would issue the following commands:
 
-<code>
+```
 mkdir Applications Distributions Documentation Tools
 
 rsync -avz www.tuhs.org::UA_Root   .
@@ -50,6 +50,6 @@ rsync -avz www.tuhs.org::UA_Applications     Applications
 rsync -avz www.tuhs.org::UA_Distributions    Distributions
 rsync -avz www.tuhs.org::UA_Documentation    Documentation
 rsync -avz www.tuhs.org::UA_Tools            Tools
-</code>
+```
 
 <br>

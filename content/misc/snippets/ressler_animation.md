@@ -1,6 +1,6 @@
 # Sandy Ressler's Animation
 
-<code>
+```
 From: Sandy Ressler
 Date: Fri, 22 Jan 2016 09:34:17 -0500
 To: Warren Toomey
@@ -24,4 +24,4 @@ processor was  specialized hardware on a PDP 11/23 (I think) can't
 remember what version of it was running Unix running and I used some
 custom language created by the folks I worked for to do the demos...was
 my first job out of school!
-</code>
+```

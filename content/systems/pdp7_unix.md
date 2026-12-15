@@ -27,27 +27,27 @@ In spite of its considerable similarity to the current file system, the PDP-7 fi
 
 The *link*  call took the form
 
-<code>
+```
 link(dir, file, newname)
-</code>
+```
 
 where *dir*  was a directory file in the current directory, *file*  an existing entry in that directory, and *newname*  the name of the link, which was added to the current directory. Because *dir*  needed to be in the current directory, it is evident that today's prohibition against links to directories was not enforced; the PDP-7 Unix file system had the shape of a general directed graph.
 
 So that every user did not need to maintain a link to all directories of interest, there existed a directory called *dd*  that contained entries for the directory of each user. Thus, to make a link to file *x*  in directory *ken*, I might do
 
-<code>
+```
 ln dd ken ken
 ln ken x x
 rm ken
-</code>
+```
 
 This scheme rendered subdirectories sufficiently hard to use as to make them unused in practice. Another important barrier was that there was no way to create a directory while the system was running; all were made during recreation of the file system from paper tape, so that directories were in effect a nonrenewable resource.
 
 The *dd*  convention made the *chdir*  command relatively convenient. It took multiple arguments, and switched the current directory to each named directory in turn. Thus
 
-<code>
+```
 chdir dd ken
-</code>
+```
 
 would move to directory *ken*. (Incidentally, *chdir*  was spelled *ch*; why this was expanded when we went to the PDP-11 I don't remember.)
 
@@ -89,10 +89,10 @@ The *exit*  system call, which previously read in a new copy of the shell (actua
 
 Curiously, the primitives that became *wait*  were considerably more general than the present scheme. A pair of primitives sent one-word messages between named processes:
 
-<code>
+```
 smes(pid, message)
 (pid, message) rmes()
-</code>
+```
 
 The target process of *smes*  did not need to have any ancestral relationship with the receiver, although the system provided no explicit mechanism for communicating process IDs except that *fork*  returned to each of the parent and child the ID of its relative. Messages were not queued; a sender delayed until the receiver read the message.
 
@@ -108,16 +108,16 @@ Although the multiple-process idea slipped in very easily indeed, there were som
 
 Another mismatch between the system as it had been and the new process control scheme took longer to become evident. Originally, the read/write pointer associated with each open file was stored within the process that opened the file. (This pointer indicates where in the file the next read or write will take place.) The problem with this organization became evident only when we tried to use command files. Suppose a simple command file contains
 
-<code>
+```
 ls
 who
-</code>
+```
 
 and it is executed as follows:
 
-<code>
+```
 sh comfile>output
-</code>
+```
 
 The sequence of events was
 
@@ -131,17 +131,17 @@ Solution of this problem required creation of a new system table to contain the 
 
 The very convenient notation for IO redirection, using the `>' and `<' characters, was not present from the very beginning of the PDP-7 Unix system, but it did appear quite early. Like much else in Unix, it was inspired by an idea from Multics. Multics has a rather general IO redirection mechanism [3] embodying named IO streams that can be dynamically redirected to various devices, files, and even through special stream-processing modules. Even in the version of Multics we were familiar with a decade ago, there existed a command that switched subsequent output normally destined for the terminal to a file, and another command to reattach output to the terminal. Where under Unix one might say
 
-<code>
+```
 ls>xx
-</code>
+```
 
 to get a listing of the names of one's files in *xx*, on Multics the notation was
 
-<code>
+```
 iocall attach user_output file xx
 list
 iocall attach user_output syn user_i/o
-</code>
+```
 
 Even though this very clumsy sequence was used often during the Multics days, and would have been utterly straightforward to integrate into the Multics shell, the idea did not occur to us or anyone else at the time. I speculate that the reason it did not was the sheer size of the Multics project: the implementors of the IO system were at Bell Labs in Murray Hill, while the shell was done at MIT. We didn't consider making changes to the shell (it was *their*  program); correspondingly, the keepers of the shell may not even have known of the usefulness, albeit clumsiness, of *iocall*. (The 1969 Multics manual [4] lists *iocall*  as an `author-maintained,' that is non-standard, command.) Because both the Unix IO system and its shell were under the exclusive control of Thompson, when the right idea finally surfaced, it was a matter of an hour or so to implement it.
 
@@ -158,7 +158,7 @@ Notes:
   - Formatting is faithfully reproduced.
   - "sys save" makes a core image.
 
-<code>
+```
 " dsw
 
    lac djmp
@@ -196,7 +196,7 @@ t1: 0
 djmp: jmp do
 dd: 056056; 040040; 040040; 040040
 dir: .=.+8
-</code>
+```
 
 In October 2009, Dennis sent Warren Toomey a private e-mail that said "In other news, I have found the book that has the [PDP-7] listings that I knew I had, that of (some) of the user-level commands. I wonder what's the best way to get it scanned?". Unfortunately, Dennis passed away before he could get the listings scanned in.
 
