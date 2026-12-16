@@ -15,9 +15,8 @@ Here is a short list of some of the existing and new idea which helped
 to shape the Unix ethos.
 
  * [Hierarchical Filesystem](filesystem.md)
- * Unstructured Files and Devices as Files
+ * [Unstructured Files and Devices as Files](files.md)
  * [Pipes](pipes.md)
- * Unix Process Model
- * Separable Shell
- * Toolkit approach
+ * [The Unix Process Model](processes.md)
+ * [Separable Shell](shell.md)
  * [The Unix Philosophy](philosophy.md)
