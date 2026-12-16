@@ -318,7 +318,7 @@ Tim Newsham
 
 [Norman Wilson](norman_wilson.md)
 
-[Chris Van Wyk](chris_wyk.md)
+[Chris Van Wyk](chris_van_wyk.md)
 
 ## Y
 
